@@ -1,0 +1,15 @@
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+}
+
+@import "tailwindcss";
+
+#taskList::-webkit-scrollbar{
+  display: none;
+}
+#AllTask::-webkit-scrollbar{
+  display: none;
+}
